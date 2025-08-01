@@ -1,6 +1,6 @@
 # Articles Management
 
-### Task:
+### Task
 ````
 You are a member of a new startup that is developing a cutting edge software that will take out any competition in no time.
 It is a new iteration of an exciting software engineering life. The product manager has assigned you a few new tasks. You cannot wait to start!
@@ -16,7 +16,7 @@ Additionally, you are required to develop an endpoint for statistics that would 
 Please also write tests to verify that your code works.
 ````
 
-### Properties:
+### Properties
 - DB: 
   - app - H2;
   - test - H2;
@@ -41,7 +41,7 @@ This will build and test the project.
 2. Run the Docker container:
 `docker run -p 8080:8080 --rm articles-app`
 
-### Default users:'
+### Default users
 - User:
 ````
   {
@@ -56,3 +56,7 @@ This will build and test the project.
     "password": "securePassword123"
   }
 ````
+
+### Test coverage
+
+![img.png](testCoverage.png)
