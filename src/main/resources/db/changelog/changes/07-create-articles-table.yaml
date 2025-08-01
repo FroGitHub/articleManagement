@@ -1,0 +1,38 @@
+databaseChangeLog:
+  - changeSet:
+      id: 07-create-articles-table.yaml
+      author: andriy
+      changes:
+        - createTable:
+            tableName: articles
+            columns:
+              - column:
+                  name: id
+                  type: bigint
+                  autoIncrement: true
+                  constraints:
+                    nullable: false
+                    primaryKey: true
+              - column:
+                  name: title
+                  type: varchar(100)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: content
+                  type: varchar(255)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: publishing_date
+                  type: date(6)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: author_id
+                  type: bigint
+                  constraints:
+                    foreignKeyName: fk_articles_users_user
+                    references: users(id)
+                    nullable: false
+                    deleteCascade: true
